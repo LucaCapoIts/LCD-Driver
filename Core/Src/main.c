@@ -306,7 +306,7 @@ int main(void)
 
   LCD_Init();
 
-  LCD_Print("Luca ");
+  LCD_Print("Luca Caporale");
 
   /* USER CODE END 2 */
 
